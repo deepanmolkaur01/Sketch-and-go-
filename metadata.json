@@ -1,0 +1,8 @@
+{
+  "name": "Sketch & Go Barcelona",
+  "description": "Draw or upload sketches of Barcelona landmarks and get AI-powered TMB metro, FGC, bus, and walking directions chained into an interactive trip with offline map support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#0F4C81" />
+  <circle cx="256" cy="256" r="196" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="4" stroke-dasharray="10 10" />
+  <!-- Stylized Sagrada Familia towers -->
+  <path d="M184 364V186l24-66 24 66v178M232 364V142l24-76 24 76v222M280 364V186l24-66 24 66v178" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M150 364h212" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" />
+  <!-- TMB Metro color stripes -->
+  <rect x="150" y="394" width="48" height="14" rx="7" fill="#E2001A" />
+  <rect x="205" y="394" width="48" height="14" rx="7" fill="#9C3E96" />
+  <rect x="260" y="394" width="48" height="14" rx="7" fill="#35A847" />
+  <rect x="315" y="394" width="48" height="14" rx="7" fill="#F6B900" />
+</svg>
